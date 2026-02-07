@@ -13,7 +13,8 @@ class HangmanApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      debugShowCheckedModeBanner: false,
+      debugShowCheckedModeBanner: false, // Bu satırı ekle
+      title: 'Hangman Game',
       theme: ThemeData(primarySwatch: Colors.blue, useMaterial3: true),
       home: const HangmanGame(),
     );
